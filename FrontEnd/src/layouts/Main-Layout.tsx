@@ -2,15 +2,15 @@ import {
   SidebarInset,
   SidebarProvider,
   SidebarTrigger,
-} from '@/components/ui/sidebar'
-import { useIsMobile } from '@/hooks/use-mobile'
-import { Button } from '@/components/ui/button'
-import { Outlet } from 'react-router-dom'
-import { AppSidebar } from '@/components/PageComponents/Sidebar/AppSidebar'
-import { Search } from 'lucide-react'
+} from "@/components/ui/sidebar";
+import { useIsMobile } from "@/hooks/use-mobile";
+import { Button } from "@/components/ui/button";
+import { Outlet } from "react-router-dom";
+import { AppSidebar } from "@/components/PageComponents/Sidebar/AppSidebar";
+import { Search } from "lucide-react";
 
 export default function MainLayout() {
-  const isMobile = useIsMobile()
+  const isMobile = useIsMobile();
 
   return (
     <SidebarProvider>
@@ -56,5 +56,5 @@ export default function MainLayout() {
         )}
       </SidebarInset>
     </SidebarProvider>
-  )
+  );
 }

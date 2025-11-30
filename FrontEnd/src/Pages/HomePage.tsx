@@ -2,7 +2,7 @@ import VideoCard from "@/components/PageComponents/Video-Card"
 
 const videos = [
   {
-    thumbnail: "/thumb1.png",
+    thumbnail: "/Node.js_logo.svg.png",
     duration: "12:14",
     title: "Master React JS — Complete Beginner to Pro Course",
     channel: "Farhan Dev",
@@ -11,7 +11,7 @@ const videos = [
     verified: true,
   },
   {
-    thumbnail: "/thumb2.png",
+    thumbnail: "/figma.png",
     duration: "9:27",
     title: "Minimal UI Design with Figma — Aesthetic Dashboard Tutorial",
     channel: "Zaina Studio",
@@ -20,7 +20,7 @@ const videos = [
     verified: true,
   },
   {
-    thumbnail: "/thumb3.png",
+    thumbnail: "/oop.png",
     duration: "18:05",
     title: "C++ OOP Project: Build an ATM System Step-by-Step",
     channel: "Nayab Codes",
@@ -29,7 +29,7 @@ const videos = [
     verified: true,
   },
   {
-    thumbnail: "/thumb4.png",
+    thumbnail: "/cleancode.png",
     duration: "6:41",
     title: "The Secret to Writing Clean JavaScript Code",
     channel: "Farhan Dev",
@@ -38,7 +38,7 @@ const videos = [
     verified: true,
   },
   {
-    thumbnail: "/thumb5.png",
+    thumbnail: "/portfolio.jpg",
     duration: "10:22",
     title: "Portfolio Website Design — Minimal Aesthetic UI in React",
     channel: "Zaina Studio",
@@ -47,7 +47,7 @@ const videos = [
     verified: true,
   },
   {
-    thumbnail: "/thumb6.png",
+    thumbnail: "/python.jpg",
     duration: "15:48",
     title: "Learn Python in 2025 — Full Course for Beginners",
     channel: "Nayab Codes",

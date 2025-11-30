@@ -8,6 +8,7 @@ import {
   Send,
   Plus,
   SquarePlay,
+  Settings,
 } from 'lucide-react';
 
 import {
@@ -40,13 +41,9 @@ export function AppSidebar({
       url: '/',
       icon: Home,
     },
+    
     {
-      title: 'Search',
-      url: '/',
-      icon: Search,
-    },
-    {
-      title: 'Reels',
+      title: 'Shorts',
       url: '/',
       icon: SquarePlay, 
     },
@@ -57,7 +54,7 @@ export function AppSidebar({
     },
     {
       title: 'Notifications',
-      url: '/',
+      url: '/notifications',
       icon: Heart,
     },
     {
@@ -65,6 +62,12 @@ export function AppSidebar({
       url: '/',
       icon: Plus,
     },
+    {
+      title: 'Dashboard',
+      url: '/dashboard',
+      icon: Settings,
+    },
+    
   ],
  
 };

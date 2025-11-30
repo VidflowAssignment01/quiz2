@@ -9,7 +9,8 @@ import VideoPage from "./Pages/VideoPlayPage";
 import { useAuthStore } from "./store/authStore";
 import { useEffect } from "react";
 import { Toaster } from "./components/ui/sonner";
-
+import DashboardPage from "./Pages/DashboardPage";
+import NotificationsPage from "./Pages/NotificationsPage";
 function App() {
   const { currUser, isCheckingAuth, checkUser } = useAuthStore();
   // const location = useLocation();
@@ -43,6 +44,8 @@ function App() {
           <Route element={<MainLayout />}>
             <Route path="/" element={<HomePage />} />
             <Route path="/X" element={<VideoPage />} />
+            <Route path="/dashboard" element={<DashboardPage />} />
+            <Route path="/notifications" element={<NotificationsPage />} />
           </Route>
         </Routes>
       </BrowserRouter>
